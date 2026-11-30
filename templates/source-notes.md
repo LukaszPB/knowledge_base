@@ -1,9 +1,17 @@
 
-# {{title}} 
+# {{title}}
 
 **Data:** {{date | format("DD.MM.YYYY")}}
 
 **Autorzy:** {{authors}}
+
+{% persist "my-notes" %}
+{% if isFirstImport %}
+
+## My notes
+
+{% endif %}
+{% endpersist %
 
 ## Definitions
 

@@ -7,7 +7,7 @@
 
 ## Definitions
 
-> <span style="color: #F19837;">“Interpretability: It is defined as the ability to explain or to provide the meaning in understandable terms to a human.” ([PDF](zotero://open-pdf/library/items/H9ZYSN5I?page=4&annotation=YKAK5T9S)) (Alejandro Barredo Arrieta, Natalia Díaz-Rodríguez, Javier Del Ser, Adrien Bennetot, Siham Tabik, Alberto Barbado, Salvador Garcia, Sergio Gil-Lopez, Daniel Molina, Richard Benjamins, Raja Chatila, Francisco Herrera, 1590962400000, p. 4)</span>
+> <span style="color: #F19837;">“Interpretability: It is defined as the ability to explain or to provide the meaning in understandable terms to a human.” ([PDF](zotero://open-pdf/library/items/H9ZYSN5I?page=4&annotation=YKAK5T9S)) (Alejandro Barredo Arrieta, Natalia Díaz-Rodríguez, Javier Del Ser, Adrien Bennetot, Siham Tabik, Alberto Barbado, Salvador Garcia, Sergio Gil-Lopez, Daniel Molina, Richard Benjamins, Raja Chatila, Francisco Herrera, 1590962400000, p. 4)</span> ^interpretability
 
 focus on human understanding, so models with to much features for example should also count
 

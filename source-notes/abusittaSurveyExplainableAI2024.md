@@ -5,6 +5,9 @@
 
 **Autorzy:** Adel Abusitta, Miles Q. Li, Benjamin C. M. Fung
 
+Strong side is paper review. Many prominent articles are mention but descriptions are lacking.
+
+Text seems generic and makes mostly obvious points.
 ## Definitions
 
 > <span style="color: #F19837;">“Simulatability. Simulatability is the property that someone (i.e., a human) can go through the machine learning model’s steps and understand them (Lage et al., 2019; Peng et al., 2022). Therefore, a human can check whether each model’s step is reasonable to her/him or not.” ([PDF](zotero://open-pdf/library/items/IZHZQX4L?page=6&annotation=VT9KQHYI)) (Adel Abusitta, Miles Q. Li, Benjamin C. M. Fung, 1733007600000, p. 6)</span>
@@ -32,7 +35,7 @@ nice, easy to understand definition
 
 
 
-> <span style="color: #F19837;">“Interpretability:. Interpretability assesses how easily a human can understand the explanation (Lipton, 2016).” ([PDF](zotero://open-pdf/library/items/IZHZQX4L?page=10&annotation=IQJUHBKV)) (Adel Abusitta, Miles Q. Li, Benjamin C. M. Fung, 1733007600000, p. 10)</span>
+> <span style="color: #F19837;">“Interpretability:. Interpretability assesses how easily a human can understand the explanation (Lipton, 2016).” ([PDF](zotero://open-pdf/library/items/IZHZQX4L?page=10&annotation=IQJUHBKV)) (Adel Abusitta, Miles Q. Li, Benjamin C. M. Fung, 1733007600000, p. 10)</span> ^interpretability
 
 
 
